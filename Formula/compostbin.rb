@@ -2,11 +2,11 @@ class Compostbin < Formula
   desc "Compostbin"
   homepage "https://github.com/reflective-exp/compostbin"
   license "MIT"
-  version "0.34.0"
+  version "0.35.0"
 
   on_arm do
     url "https://github.com/reflective-exp/compostbin/releases/download/v#{version}/compostbin-darwin-arm64.tar.gz"
-    sha256 "6666daa747afe9cf41754ab417864cab81aa9848035664477176e7845f06f9f3"
+    sha256 "e06eafa00fb8bc636ede0108b499d3ef315a704bda44fa85e6fb2c5bb15aad4e"
   end
 
   def install
